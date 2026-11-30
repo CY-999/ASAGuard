@@ -1,7 +1,11 @@
 
 /data/
-results/
-outputs/
+/outputs/
+/logs/
+/build/
+/dist/
+/.venv/
+/.env
 checkpoints/
 runs/
 wandb/
